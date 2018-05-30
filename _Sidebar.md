@@ -2,7 +2,7 @@
 
 ## Setup
 
-1. Setup the Mission
+* Setup the Mission
   * Control Object
   * Trigger Area
   * Shooting Positions
