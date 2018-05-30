@@ -42,7 +42,7 @@ If you used the "spawn" range type, simply put **nil** for this value and skip t
 
 This is going to be a list of events which happen when your range is started. For each event, you specify what happens and for how long, i.e. raise targets 4 and 6 for 5 seconds. You could also show a message to the player, such as "Reload your weapon" for 10 seconds.
 
-This value will an array. You would create the two events above like this, assuming that's all you wanted:
+This value will be an array. You would create the two events above like this, assuming that's all you wanted:
 ```
 [
   [[4,6], 5],  
