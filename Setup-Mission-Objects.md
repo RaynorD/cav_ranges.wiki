@@ -3,12 +3,15 @@ Aside from the targets themselves, a range has several support objects which ser
 ### Why use special names?
 Naming the objects a standard format allows the scripts to access the range objects in an organized manner, without having to maintain a separate list in a script somewhere.
 
+**Note: Spaces have been added to the name formats to improve readability and formatting, remove them for the actual name.**  
+
 ## Control Object
 ![control object](https://i.imgur.com/ROxMku3.png)  
 
 The control or "brain" object for the range. This object is what the actions to control the range are added to, and is also used to store script variables. There is only one ctrl object per range. It can be any kind of object, but I'd recommend something that indicates interaction. Location does not matter.
 
-Name format: **(range tag)**_ctrl
+Name format: **(range tag)** _ ctrl  
+Example: **gr_ctrl**
 
 ## Trigger Area
 ![Trigger Area](https://i.imgur.com/jyl6hrT.png)  
@@ -18,14 +21,21 @@ A trigger encompassing the whole area that players may occupy while using or obs
   * Activation Type = Present
   * Repeatable = True
 
-Name format: **(range tag)**_trg
+Name format: **(range tag)** _ trg  
+Example: **gr_trg**
 
 ## Shooting Positions
 ![Shooting pos](https://i.imgur.com/zsX507N.png)  
 
 Each lane has a shooting position. The closest player to this object within a few meters is shown as the shooter on the range UI, and included in the chat log when a range is completed. Currently it is purely cosmetic. The object can be anything, I have used actual shooting positions (ShootingPos_F) and helper spheres (Sign_Sphere100cm_F, etc) set to hidden.
 
+Name format: **(range tag)** _ shootingPos _ l **(lane #)**  
+Example: **gr_shootingPos_l3**
+
 ## Targets
-![targets](https://i.imgur.com/k87vs2Z.png)  
+![targets](https://i.imgur.com/EeulPNU.png)  
 
 A target, gets shot at. If using the "targets" range mode, a popup target (that uses the "terc" animation to popup) must be used. If using the "spawn" mode, anything that can die can be used.
+
+Name format: **(range tag)** _ target _ l **(lane #)** _ t **(target #)**   
+Example: **gr_target_l3_t6**
