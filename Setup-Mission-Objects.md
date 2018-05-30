@@ -39,3 +39,25 @@ A target, gets shot at. If using the "targets" range mode, a popup target (that 
 
 Name format: **(range tag)** _ target _ l **(lane #)** _ t **(target #)**   
 Example: **gr_target_l3_t6**
+
+***
+
+To conclude, let's create an example range listing all its named objects: It will be an automatic rifle range, so let's set the range tag to "ar" in the range init. It will have 2 lanes with 3 targets each. 
+
+One per range:
+ar_ctrl
+ar_trg
+
+Per lane:
+ar_shootingPos_l1
+ar_shootingPos_l2
+
+Lane 1 targets:
+ar_target_l1_t1
+ar_target_l1_t2
+ar_target_l1_t3
+
+Lane 2 targets:
+ar_target_l2_t1
+ar_target_l2_t2
+ar_target_l2_t3
