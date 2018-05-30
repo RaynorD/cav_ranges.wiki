@@ -1,6 +1,6 @@
 [Home](https://github.com/RaynorD/cav_ranges/wiki/Home)
 
-## Making a Range 101
+## Creating a Range
 
 * [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects)
   * [Control Object](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#control-object)
