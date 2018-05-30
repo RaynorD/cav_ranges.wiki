@@ -1,4 +1,4 @@
-Aside from the targets themselves, a range has several support objects which serve different functions. These objects (and the targets) must be set to very specific names in the editor. Before proceeding you should have decided on a range tag for your range in the previous article, since it will be used in the name of every object on the range. 
+Aside from the targets themselves, a range has several support objects which serve different functions. These objects (and the targets) must be set to very specific names in the editor. Before proceeding you should have decided on a range tag for your range in the [previous article](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)), since it will be used in the name of every object on the range. 
 
 ### Why use special names?
 Naming the objects a standard format allows the scripts to access the range objects in an organized manner, without having to maintain a separate list in a script somewhere.
@@ -21,5 +21,8 @@ A trigger encompassing the whole area that players may occupy while using or obs
 Name format: **(range tag)**_trg
 
 ## Shooting Positions
+![Shooting pos](https://i.imgur.com/zsX507N.png)  
+
+Each lane has a shooting position. The closest player to this object within a few meters is shown as the shooter on the range UI, and included in the chat log when a range is completed. Currently it is purely cosmetic. The object can be anything, I have used actual shooting positions (ShootingPos_F) and helper spheres (Sign_Sphere100cm_F, etc) set to hidden.
 
 ## Targets
