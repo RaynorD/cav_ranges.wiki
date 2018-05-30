@@ -8,7 +8,7 @@
   * Shooting Positions
   * Targets
 
-2. Call createRange
+* Call createRange
 
 [Naming Objects](https://github.com/RaynorD/cav_ranges/wiki/Naming-Objects)
 
