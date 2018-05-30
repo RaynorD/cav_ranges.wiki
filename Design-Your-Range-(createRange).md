@@ -36,7 +36,7 @@ _Number, required_
 The number of targets each lane of your range has. 
 
 ### 6 - Sequence
-_Array, see below_  
+_Array, possibly optional_  
 
 If you used the "spawn" range type, simply put **nil** for this value and skip to the next section. It is required for "targets" type, since this is the whole point of the framework.  
 
@@ -55,7 +55,13 @@ The sequence will execute each event with a short pause in between, then move to
 ### 7 - Qualification Tiers
 _Array, optional_  
 
-This is a list of numbers representing the different levels of qualification, depending on how well someone scored on the range. The awards currently mirror the US army's qualifications, in decreasing scores: expert, sharpshooter, marksman, no go. However this is configurable, and will be more so in a later update.
+This is a list of numbers representing the different levels of qualification, depending on how well someone scored on the range. The awards currently mirror the US army's qualifications, in decreasing scores: expert, sharpshooter, marksman, no go. However this is [configurable](https://github.com/RaynorD/cav_ranges/blob/master/cav_ranges/fnc/fn_postInit.sqf), and will be more easily so in a later update.  
+
 Once you know your range sequence, figure out how many total targets the player should have hit to earn each award. Expert being the highest, down to no go meaning they didn't pass. 
+
+Example using US army qualifications for their max score of 40:  
+`[38,30,23]`
+
+Any score above 38 gets expert, any score between 30 and 38 gets sharpshooter, 23 to 30 gets marksman, and below 23 gets no go.  
 
 Now you're ready to move on and [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects).
