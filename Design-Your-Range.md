@@ -1,7 +1,7 @@
 The first step is to design the specifications for your range. These can of course be changed later, but we need to refer to some of these terms in the next section as you setup the mission. I recommend opening a text file and placing each of these into it as you go. 
 
-## Range Rules
-Whether you are creating a range from scratch or applying cav_ranges to an existing range, there are some rules it must follow.
+### Range Rules
+Whether you are creating a range from scratch or applying cav_ranges to an existing range, there are some rules to keep in mind that it must follow.
 * All lanes must have the same number of targets. I recommend they are the same distance from the shooter but that is not required. 
 
 ## Range Parameters
