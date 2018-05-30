@@ -2,15 +2,15 @@
 
 ## Setup Guide
 
-* [Design Your Range (createRange)](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange))
+1. [Design Your Range (createRange)](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange))
 
-* [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects)
-  * [Control Object](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#control-object)
-  * [Trigger Area](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#trigger-area)
-  * [Shooting Positions](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#shooting-positions)
-  * [Targets](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#targets)
+2. [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects)
+    * [Control Object](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#control-object)
+    * [Trigger Area](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#trigger-area)
+    * [Shooting Positions](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#shooting-positions)
+    * [Targets](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#targets)
 
-* Call createRange
+3. Call createRange
 
 [Naming Objects](https://github.com/RaynorD/cav_ranges/wiki/Naming-Objects)
 
