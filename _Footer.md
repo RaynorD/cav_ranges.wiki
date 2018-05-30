@@ -1,0 +1,1 @@
+Cav_ranges is a framework by WO1.Raynor.D for training courses of the 7th Cavalry Gaming Regiment at ([7cav.us](https://7cav.us))
