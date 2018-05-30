@@ -1,8 +1,8 @@
 
-# Control Object
+## Control Object
 
-# Trigger Area
+## Trigger Area
 
-# Shooting Positions
+## Shooting Positions
 
-# Targets
+## Targets
