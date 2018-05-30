@@ -3,6 +3,10 @@
 ## Setup
 
 1. Setup the Mission
+  * Control Object
+  * Trigger Area
+  * Shooting Positions
+  * Targets
 
 2. Call createRange
 
