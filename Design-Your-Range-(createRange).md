@@ -1,4 +1,4 @@
-The first step is to design the specifications for your range. These can of course be changed later, but we need to refer to some of these terms in the next article as you setup the mission itself. I recommend opening a text file and placing each of these into it as you go. This article also functions as a reference for the createRange function, which you will call in the mission init.
+The first step is to design the specifications for your range. These can of course be changed later, but we need to refer to some of these terms in the next article as you setup the mission itself. I recommend opening a text file and placing each of these into it as you go, because these are the arguments for the createRange function which you will add to init.sqf.
 
 ### Rules
 Whether you are creating a range from scratch or applying cav_ranges to an existing range, there are some rules to keep in mind that it must follow.
