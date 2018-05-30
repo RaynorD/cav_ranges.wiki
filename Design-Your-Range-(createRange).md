@@ -9,11 +9,11 @@ Whether you are creating a range from scratch or applying cav_ranges to an exist
 ### 1 - Type
 _String, required_  
 
-This value should reflect what general kind of range it is. There are currently two types available:
+This value must be one of several strings, each of which represent a code module. There are currently two modules available:
 * **"targets"** - The usual practice range with targets that popup, and go down when they are hit. This type has a sequence, allowing you to raise targets sequentially, have the player engage each one, then tally the scores and show a qualification. Sequences and qualifications are both discussed more in depth later in this page.
 * **"spawn"** - This type was designed around an anti-tank range, but could be used for other purposes. The targets are some kind of killable object, like a tank. Upon killing one of the targets, the score is increased. There is no sequence with this type; the range is reset manually via action.  
 
-This value is what makes the framework modular. Code for other modules can be easily added down the road (which are planned).
+Because of this modularity, code for other modules can be easily added down the road (which are planned).
 
 ### 2 - Title
 _String, required_  
