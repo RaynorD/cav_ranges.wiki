@@ -2,7 +2,7 @@
 
 ## Creating a Range
 
-* [Design Your Range](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range)
+* [Design Your Range (createRange)](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range)
 
 * [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects)
   * [Control Object](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#control-object)
