@@ -38,9 +38,9 @@ The number of targets each lane of your range has.
 ### 6 - Sequence
 _Array, possibly optional_  
 
-If you used the "spawn" range type, simply put **nil** for this value and skip to the next section. It is required for "targets" type, since this is the whole point of the framework.  
+If you used the "spawn" range type, simply put **nil** for this value and skip to the next section. It is however required for "targets" type, since this is the whole point of the framework.  
 
-This is going to be a list of events which happen when your range is started. For each event, you specify what happens and for how long, i.e. raise targets 4 and 6 for 5 seconds. You could also show a message to the player, such as "Reload your weapon" for 10 seconds.
+This is going to be a list of events which happen when your range is started. For each event, you specify two things: **what happens** and **for how long**. For example raise targets 4 and 6 for 5 seconds. You could also show a message on the range UI, such as "Reload your weapon" for 10 seconds.
 
 This value will be an array. You would create the two events above like this, assuming that's all you wanted:
 ```
@@ -49,8 +49,22 @@ This value will be an array. You would create the two events above like this, as
   ["Reload your weapon, 10]  
 ]  
 ```
+A short grenade range example:
+```
+  [
+    ["Ready your grenades",5],
+    ["Range is hot!",2],
+    [[1],15],
+    [[2,3],15],
+    [[4],15],
+    [[5,6],15],
+    [[7,8],15],
+    ["Range complete.",1],
+    ["Final scores:",0]
+  ],
+```
 
-The sequence will execute each event with a short pause in between, then move to the next. When the last event is done, the targets will all be reset and it will award each lane with a qualification, as described next.
+The sequence will execute each event with a short pause in between ([configurable](https://github.com/RaynorD/cav_ranges/blob/ba392170536ccf56fbcba3dbe583b71809b7a445/cav_ranges/fnc/fn_startRange.sqf#L104)), then move to the next. When the last event is done, the targets will all be reset and it will award each lane with a qualification, as described next.
 
 ### 7 - Qualification Tiers
 _Array, optional_  
@@ -62,6 +76,6 @@ Once you know your range sequence, figure out how many total targets the player 
 Example using US army qualifications for their max score of 40:  
 `[38,30,23]`
 
-Any score above 38 gets expert, any score between 30 and 38 gets sharpshooter, 23 to 30 gets marksman, and below 23 gets no go.  
+Any score 38 or above gets expert, 30 to 37 gets sharpshooter, 23 to 29 gets marksman, and below 23 gets no go.  
 
 Now you're ready to move on and [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects).
