@@ -12,19 +12,18 @@ This value should reflect what kind of range you want to make. There are current
 
 This value is the modular part of the framework. Code for other modules can be easily added down the road (and are planned).
 
-## Title
+### Title
 This is simply the full name of the range as you want it to appear. "Rifle Range", for example.
 
-## Tag
+### Tag
 This is essentially the "variable" name of the range. It will be used in object names later, so keep it short. Maybe "rr" for rifle range, for example.
 
-## Lane Count
+### Lane Count
 The number of lanes your range has.
 
-## Targets per Lane
+### Targets per Lane
 The number of targets each lane of your range has. 
- 
-**Note: all lanes MUST have the same number of targets.**
-## Sequence
 
-## Qualification Tiers
+### Sequence
+
+### Qualification Tiers
