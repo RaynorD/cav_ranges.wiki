@@ -58,4 +58,4 @@ _Array, optional_
 This is a list of numbers representing the different levels of qualification, depending on how well someone scored on the range. The awards currently mirror the US army's qualifications, in decreasing scores: expert, sharpshooter, marksman, no go. However this is configurable, and will be more so in a later update.
 Once you know your range sequence, figure out how many total targets the player should have hit to earn each award. Expert being the highest, down to no go meaning they didn't pass. 
 
-Now you're ready to move on to [https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects](Setup Mission Objects).
+Now you're ready to move on and [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects).
