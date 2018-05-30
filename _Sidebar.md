@@ -1,4 +1,4 @@
-[Introduction](https://github.com/RaynorD/cav_ranges/wiki/Introduction)
+[Home](https://github.com/RaynorD/cav_ranges/wiki/Home)
 
 ## Setup
 
