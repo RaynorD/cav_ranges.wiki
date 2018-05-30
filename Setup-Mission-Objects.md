@@ -26,3 +26,6 @@ Name format: **(range tag)**_trg
 Each lane has a shooting position. The closest player to this object within a few meters is shown as the shooter on the range UI, and included in the chat log when a range is completed. Currently it is purely cosmetic. The object can be anything, I have used actual shooting positions (ShootingPos_F) and helper spheres (Sign_Sphere100cm_F, etc) set to hidden.
 
 ## Targets
+![targets](https://i.imgur.com/k87vs2Z.png)  
+
+A target, gets shot at. If using the "targets" range mode, a popup target (that uses the "terc" animation to popup) must be used. If using the "spawn" mode, anything that can die can be used.
