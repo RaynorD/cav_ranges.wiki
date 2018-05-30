@@ -1,30 +1,59 @@
-The first step is to design the specifications for your range. These can of course be changed later, but we need to refer to some of these terms in the next section as you setup the mission. I recommend opening a text file and placing each of these into it as you go. 
+The first step is to design the specifications for your range. These can of course be changed later, but we need to refer to some of these terms in the next article as you setup the mission itself. I recommend opening a text file and placing each of these into it as you go. This article also functions as a reference for the createRange function, which you will call in the mission init.
 
 ### Rules
 Whether you are creating a range from scratch or applying cav_ranges to an existing range, there are some rules to keep in mind that it must follow.
 * All lanes must have the same number of targets. I recommend they are the same distance from the shooter but that is not required. 
-* There's probably more rules I'm forgetting.
+* In the function call, if a value is optional and you don't want to use it, you must put **nil** in its place if there is a later argument that you do use.
 
 ## Range Parameters
-### Type
+### 1 - Type
+_String, required_  
+
 This value should reflect what general kind of range it is. There are currently two types available:
-* **targets** - The usual practice range with targets that popup, and go down when they are hit. This type has a sequence, allowing you to raise targets sequentially, have the player engage each one, then tally the scores and show a qualification. Sequences and qualifications are both discussed more in depth later in this page.
-* **spawn** - This type was designed around an anti-tank range, but could be used for other purposes. The targets are some kind of killable object, like a tank. Upon killing one of the targets, the score is increased. There is no sequence with this type; the range is reset manually via action.  
+* **"targets"** - The usual practice range with targets that popup, and go down when they are hit. This type has a sequence, allowing you to raise targets sequentially, have the player engage each one, then tally the scores and show a qualification. Sequences and qualifications are both discussed more in depth later in this page.
+* **"spawn"** - This type was designed around an anti-tank range, but could be used for other purposes. The targets are some kind of killable object, like a tank. Upon killing one of the targets, the score is increased. There is no sequence with this type; the range is reset manually via action.  
 
-This value is the modular part of the framework. Code for other modules can be easily added down the road (which are planned).
+This value is what makes the framework modular. Code for other modules can be easily added down the road (which are planned).
 
-### Title
-This is simply the full name of the range as you want it to appear. "Rifle Range", for example.
+### 2 - Title
+_String, required_  
 
-### Tag
-This is essentially the "variable" name of the range. It will be used in object names later, so keep it short. Maybe "rr" for rifle range, for example.
+This is simply the full name of the range as you want it to appear. **"Rifle Range"**, for example.
 
-### Lane Count
+### 3 - Tag
+_String, required_  
+
+This is essentially the "variable" name of the range. It will be used in object names later, so keep it short. Maybe **"rr"** for rifle range, for example.
+
+### 4 - Lane Count
+_Number, required_  
+
 The number of lanes your range has.
 
-### Targets per Lane
+### 5 - Targets per Lane
+_Number, required_  
+
 The number of targets each lane of your range has. 
 
-### Sequence
+### 6 - Sequence
+_Array, see below_  
 
-### Qualification Tiers
+If you used the "spawn" range type, simply put **nil** for this value and skip to the next section. It is required for "targets" type, since this is the whole point of the framework.  
+
+This is going to be a list of events which happen when your range is started. For each event, you specify what happens and for how long, i.e. raise targets 4 and 6 for 5 seconds. You could also show a message to the player, such as "Reload your weapon" for 10 seconds.
+
+This value will an array. You would create the two events above like this, assuming that's all you wanted:
+```
+[
+  [[4,6], 5],  
+  ["Reload your weapon, 10]  
+]  
+```
+
+The sequence will execute each event with a short pause in between, then move to the next. When the last event is done, the targets will all be reset and it will award each lane with a qualification, as described next.
+
+### 7 - Qualification Tiers
+_Array, optional_  
+
+This is a list of numbers representing the different levels of qualification, depending on how well someone scored on the range. Currently the tiers directly mirror the US army's qualifications: Expert, sharpshooter, marksman, no go. However this will be highly configurable in a later update.
+Once you know your range sequence, figure out how many
