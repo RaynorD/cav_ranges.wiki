@@ -1,5 +1,5 @@
 ## The .rpt file  
-A lot of error checking has been built in to the framework to gracefully alert the administrator via the server rpt file to exactly what has gone wrong. By default the rpt is located here:
+A lot of error checking has been built into the framework to gracefully alert the administrator via the server rpt file to exactly what has gone wrong. By default the rpt is located here:
 
 `%userprofile%\AppData\Local\Arma 3`
 
@@ -16,7 +16,7 @@ So searching "ranges" should show you all the output from the framework. If you 
 This is saying that it couldn't find that object and you should check that that object is named correctly.
 
 ## Script Errors
-If you can't find any errors mentioned by debug output, a script error may have occured.
+If you can't find any errors mentioned by debug output, a script error may have occured. I did my best to handle as many errors as possible within the framework but some are bound to slip through.
 
 Searching the log for "expression" will take you to any script errors. They will have a similar structure to this:
 
