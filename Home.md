@@ -4,9 +4,9 @@ Cav_ranges is a modular framework for practice target ranges in Arma 3. It allow
 
 ![range](https://i.imgur.com/P0WqD4Y.png)
 
-# Features
+## Features
 
-## Fully Modular Framework
+### Fully Modular Framework
 Modular design allows multiple types of ranges to be configured and operated with common functionality.  
 
 Current modules:
@@ -15,12 +15,25 @@ Current modules:
 
 The common framework allows fast integration of new modules with completely different functionality, of which several are in development.
 
-## Easy configuration
-Extremely minimal syntax of configuration files allows end users to quickly dictate how ranges behave.
+### Easy configuration
+After some quick editor setup, all configuration is done via one function to create each range.
+
+```
+  "targets", //range type
+  "Rifle Range", // title text
+  r2", // range tag
+  6, // lane count
+  8, // targets per lane
+  ...
+  [38,30,23] // qualification tiers
+```
+
+### Automated Range Sequencing
+Popup ranges become trivial to control. A minimal syntax of "what and how long" is all that's needed.
 
 ```
   ["Load your magazine",5],
-  ["Assume a prone position and standby",3],
+  ["Assume a prone position and standby",3],-
   ["Range is hot!",1],
   [[8],5],
   [[2],5],
@@ -28,11 +41,7 @@ Extremely minimal syntax of configuration files allows end users to quickly dict
   [[3,5],5],
 ```
 
-## Automated Range Sequencing
-Popup ranges become trivial to control, requiring only minimal information from the end user about what happens and how long.
-
-
-## Range User Interface
-A fully featured display shows live information about the range, including player scores, who's shooting, and qualification awards.  
+### Range User Interface
+A fully featured display shows real time information about the range, including range messages, who's shooting and their score, and qualification awards once the range is complete.  
 
 ![range ui](https://i.imgur.com/R9RI2if.png)
