@@ -10,4 +10,6 @@
     * [Shooting Positions](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#shooting-positions)
     * [Targets](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#targets)
 
-[CreateRange Examples](https://github.com/RaynorD/cav_ranges/wiki/Calling-createRange)
+## [CreateRange Examples](https://github.com/RaynorD/cav_ranges/wiki/Calling-createRange)
+
+## [Troubleshooting](https://github.com/RaynorD/cav_ranges/wiki/Troubleshooting)
