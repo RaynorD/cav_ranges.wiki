@@ -11,7 +11,3 @@
     * [Targets](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#targets)
 
 [CreateRange Examples](https://github.com/RaynorD/cav_ranges/wiki/Calling-createRange)
-
-[Naming Objects](https://github.com/RaynorD/cav_ranges/wiki/Naming-Objects)
-
-[Creating a Range](https://github.com/RaynorD/cav_ranges/wiki/Creating-a-Range)
