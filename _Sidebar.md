@@ -1,6 +1,6 @@
 ### [Home](https://github.com/RaynorD/cav_ranges/wiki/Home)
 
-## Setup Guide
+### Setup Guide
 
 1. [Design Your Range (createRange)](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange))
 
