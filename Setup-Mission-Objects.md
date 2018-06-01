@@ -51,7 +51,7 @@ Example: **gr_speaker_1**, **gr_speaker_2**, etc
 
 ### Example Range
 
-To conclude, let's create an example range listing all its named objects: It will be an automatic rifle range, so let's set the range tag to "ar" in the range init. It will have 2 lanes with 3 targets each.  
+To conclude, let's create an example range listing all its named objects. Let's say it's an automatic rifle range, so let's set the range tag to "ar" in the range init. It will have 2 lanes with 3 targets each.  
 
 ar_ctrl  
 ar_trg  
