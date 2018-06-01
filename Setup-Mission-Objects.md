@@ -66,3 +66,8 @@ ar_target_l1_t3
 ar_target_l2_t1  
 ar_target_l2_t2  
 ar_target_l2_t3  
+
+## You're done!
+Once your objects are setup, all that's left is to complete the createRange call, and your range will be fully functional. For examples of the createRange call, see [createRange examples](https://github.com/RaynorD/cav_ranges/wiki/Calling-createRange).
+
+If you're having problems, see [troubleshooting](https://github.com/RaynorD/cav_ranges/wiki/Troubleshooting).
