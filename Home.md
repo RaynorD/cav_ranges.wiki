@@ -41,7 +41,7 @@ Popup ranges become trivial to control. A minimal syntax of "what and how long" 
 ```
 
 ### Range User Interface
-A fully featured display shows real time information about the range, including range messages, who's shooting and their score, and qualification awards once the range is complete.  
+A real time display shows information about the range, including range instructions, who's shooting and their score, and qualification awards once the range is complete.  
 
 ![range ui](https://i.imgur.com/R9RI2if.png)
 
