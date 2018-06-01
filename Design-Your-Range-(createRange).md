@@ -18,7 +18,7 @@ This value must be one of several strings, each of which represent a code module
 * **"targets"** - The usual practice range with targets that popup, and go down when they are hit. This type has a sequence, allowing you to raise targets sequentially, have the player engage each one, then tally the scores and show a qualification. Sequences and qualifications are both discussed more in depth later in this page.
 * **"spawn"** - This type was designed around an anti-tank range, but could be used for other purposes. The targets are some kind of killable object, like a tank. Upon killing one of the targets, the score is increased. There is no sequence with this type; the range is reset manually via action.  
 
-Because of this modularity, code for other modules can be easily added down the road (which are planned).
+Because of this modularity, code for other modules with completely different behavior can be easily added down the road (which are planned).
 
 ### 2 - Title
 _String, required_  
