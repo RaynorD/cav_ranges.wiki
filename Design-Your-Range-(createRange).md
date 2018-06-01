@@ -67,7 +67,7 @@ A short grenade range example:
 The sequence will execute each event with a short pause in between ([configurable](https://github.com/RaynorD/cav_ranges/blob/ba392170536ccf56fbcba3dbe583b71809b7a445/cav_ranges/fnc/fn_startRange.sqf#L104)), then move to the next. When the last event is done, the targets will all be reset and it will award each lane with a qualification, as described next.
 
 ### 7 - Target Grouping
-Set this to **nil** for now, it's not yet implemented.
+Not yet implemented, set to **nil**.
 
 ### 8 - Qualification Tiers
 _Array, optional_  
