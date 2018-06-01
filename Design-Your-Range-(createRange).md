@@ -66,7 +66,10 @@ A short grenade range example:
 
 The sequence will execute each event with a short pause in between ([configurable](https://github.com/RaynorD/cav_ranges/blob/ba392170536ccf56fbcba3dbe583b71809b7a445/cav_ranges/fnc/fn_startRange.sqf#L104)), then move to the next. When the last event is done, the targets will all be reset and it will award each lane with a qualification, as described next.
 
-### 7 - Qualification Tiers
+### 7 - Target Grouping
+Set this to **nil** for now, it's not yet implemented.
+
+### 8 - Qualification Tiers
 _Array, optional_  
 
 This is a list of numbers representing the different levels of qualification, depending on how well someone scored on the range. The awards currently mirror the US army's qualifications, in decreasing scores: expert, sharpshooter, marksman, no go. However this is [configurable](https://github.com/RaynorD/cav_ranges/blob/master/cav_ranges/fnc/fn_postInit.sqf), and will be more easily so in a later update.  
