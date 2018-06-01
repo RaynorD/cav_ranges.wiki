@@ -9,6 +9,7 @@
     * [Trigger Area](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#trigger-area)
     * [Shooting Positions](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#shooting-positions)
     * [Targets](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#targets)
+    * [Loudspeakers](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#loudspeakers)
 
 ### [CreateRange Examples](https://github.com/RaynorD/cav_ranges/wiki/Calling-createRange)
 
