@@ -83,6 +83,6 @@ Any score 38 or above gets expert, 30 to 37 gets sharpshooter, 23 to 29 gets mar
 
 ## 9 - Player Actions
 _Boolean, optional_  
-When set to true this range will add an action to all instructor's collapsible scroll wheel menu.  
+When set to true start and stop actions for this range will be added to instructor's collapsible scroll wheel menu.  
 
 Now you're ready to move on and [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects).
