@@ -1,4 +1,4 @@
-## Opening The .rpt file  
+## Opening the .rpt file  
 A lot of error checking has been built into the framework to gracefully alert the administrator via the server rpt file to exactly what has gone wrong. By default the rpt is located here:
 
 `%userprofile%\AppData\Local\Arma 3`
