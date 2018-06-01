@@ -1,5 +1,5 @@
 # cav_ranges
-This modular framework allows rapid setup and configuration of fully featured practice target ranges in Arma 3.
+This modular framework allows rapid setup and configuration of multiple, fully featured practice target ranges in Arma 3.
 
 ![range](https://i.imgur.com/P0WqD4Y.png)
 
