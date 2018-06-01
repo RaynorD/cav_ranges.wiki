@@ -81,4 +81,8 @@ Example using US army qualifications for their max score of 40:
 
 Any score 38 or above gets expert, 30 to 37 gets sharpshooter, 23 to 29 gets marksman, and below 23 gets no go.  
 
+## 9 - Player Actions
+_Boolean, optional_  
+When set to true this range will add an action to all instructor's collapsible scroll wheel menu.  
+
 Now you're ready to move on and [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects).
