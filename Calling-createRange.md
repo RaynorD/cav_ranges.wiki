@@ -1,12 +1,12 @@
-Once your mission objects are setup, all that's left is to actually make the function call. As createRange is deeply discussed in [Design Your Range](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)), this article will simply list several examples of ranges. 
+Once your mission objects are setup, all that's left is to actually make the function call. You should have your arguments ready to go from [Design Your Range](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)), so this article will serve as an example for the syntax to assist you in finalizing your function call.  
 
-### Single lane, 8 target grenade range:
+### 4 lane, 8 target grenade range:
 ```
 [
   "targets", //range type
   "Grenade Range", // title text
   "gr", // range tag
-  1, // lane count
+  4, // lane count
   8, // targets per lane
   [ // Range sequence
     ["Ready your grenades",5],
