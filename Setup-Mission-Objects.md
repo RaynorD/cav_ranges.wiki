@@ -8,7 +8,7 @@ Naming the objects a standard format allows the scripts to access the range obje
 ## Control Object
 ![control object](https://i.imgur.com/ROxMku3.png)  
 
-The control or "brain" object for the range. This object is what the actions to control the range are added to, and is also used to store script variables. There is only one ctrl object per range. It can be any kind of object, but I'd recommend something that indicates interaction. Location does not matter.
+The control or "brain" object for the range. This object is what the actions to control the range are added to (also available as player actions), and is also used to store script variables. There is only one ctrl object per range. It can be any kind of object, but I'd recommend something that indicates interaction. Location does not matter.
 
 Name format: **(range tag)** _ ctrl  
 Example: **gr_ctrl**
