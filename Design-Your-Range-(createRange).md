@@ -1,4 +1,9 @@
-Whether you are creating a range from scratch or applying the framework to an existing range, the first step is to design or write down some key specifications for your range. These can of course be easily changed later, but we need to refer to some of these terms in the next article as you setup the mission objects. I recommend opening a text file and placing each of these values into it as you go, because these are the arguments for the createRange function which you will call via init.sqf. This article also serves as a reference for the createRange function.
+### Getting Started
+Whether you are creating a range from scratch or applying the framework to an existing range, the first step is to design or write down some key specifications for your range. These can of course be easily changed later, but we need to refer to some of these terms in the next article as you setup the mission objects.  
+
+I recommend opening a text file and placing each of these values into it as you go, because these are the arguments for the createRange function which you will call via init.sqf.  
+
+This article also serves as a reference for the createRange function.
 
 ### Rules
 Whether you are creating a range from scratch or applying the framework to an existing range, there are some rules to keep in mind that you must follow for everything to work right.
