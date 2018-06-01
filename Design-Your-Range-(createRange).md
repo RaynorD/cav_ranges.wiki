@@ -6,7 +6,7 @@ I recommend opening a text file and placing each of these values into it as you 
 This article also serves as a reference for the createRange function.
 
 ### Rules
-Whether you are creating a range from scratch or applying the framework to an existing range, there are some rules to keep in mind that you must follow for everything to work right.
+As you move forward, there are some rules to keep in mind for everything to work right.
 * All lanes must have the same number of targets. I recommend they are the same distance from the shooter but that is not required. 
 * In the function call, if a value is optional and you don't want to use it, you must put **nil** in its place if there is a later argument that you do use.
 
