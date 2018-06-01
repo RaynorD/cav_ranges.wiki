@@ -84,9 +84,12 @@ Any score 38 or above gets expert, 30 to 37 gets sharpshooter, 23 to 29 gets mar
 ## 9 - Player Actions
 _Boolean, optional_  
 When set to true, start and stop actions for this range will be added to instructor's collapsible scroll wheel menu.  
+![actions](https://i.imgur.com/uVNfufw.jpg)  
 
 ## 10 - Custom Texture
 _Boolean, optional_  
-When set to true, if popup targets are used on this range they will be set to a custom black texture for better visibility.  
+When set to true, if popup targets are used on this range they will be set to a custom black texture for better visibility against light terrain.  
+![targets](https://i.imgur.com/Rao9nn1.png)  
+ 
 
 Now you're ready to move on and [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects).
