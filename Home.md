@@ -45,7 +45,7 @@ A real time display shows information about the range, including range instructi
 
 ![range ui](https://i.imgur.com/R9RI2if.png)
 
-## Vanilla Compatible
+### Vanilla Compatible
 Though it is crafted following CBA conventions, the framework is self-contained and does not rely on CBA or any other mod, so it can be used on vanilla missions and servers, and without fear of a dependency update causing problems.
 
 ## Setup Guide
