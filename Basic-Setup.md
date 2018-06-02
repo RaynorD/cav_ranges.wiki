@@ -5,10 +5,12 @@ This guide will assume you know how to place and name objects in the [Eden Edito
 ### The Core Steps
 There are essentially only four things you need to do:
 
-1. Add a line to description.ext
-2. Place the targets and support objects in the editor to your liking
-3. Name the objects using the standard formats
-4. Add the createRange function to init.sqf
+- Add a line to description.ext
+- Place the targets and support objects in the editor to your liking
+- Name the objects using the standard formats
+- Add the createRange function to init.sqf
+
+The order you follow doesn't matter, but this guide will follow that pattern.
 
 After that, the framework does the rest. 
 
