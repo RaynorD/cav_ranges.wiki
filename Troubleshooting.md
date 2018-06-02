@@ -16,7 +16,7 @@ So searching "ranges" should show you all the output from the framework. If you 
 
 `15:41:30 (CAV) [RANGES] ERROR: Shooting pos (gr_shootingPos_l1) is null: ... `  
 
-This is saying that it couldn't find that object and you should check that that object is named correctly.
+This is saying that it couldn't find that object and you should check that the shooting pos on gr lane 1 is named correctly.
 
 `LOG` and `INFO` are harmless output for troubleshooting later errors, and `WARNING` means something is wrong but function can continue for the most part.
 
