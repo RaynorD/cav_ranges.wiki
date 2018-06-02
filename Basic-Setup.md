@@ -8,9 +8,11 @@ There are essentially only four things you need to do:
 - Add a line to description.ext
 - Place the targets and support objects in the editor to your liking
 - Name the objects using the standard formats
-- Add a createRange function call to init.sqf for each range
+- Add a createRange function call to init.sqf
 
 After that, the framework does the rest. 
+
+If you have multiple ranges, you would repeat the process (minus description.ext) for each range.
 
 ### Description.ext
 We need to add a line to [description.ext](https://community.bistudio.com/wiki/Description.ext) to tell Arma where the framework's code is. Description.ext goes in the mission folder root. You can open a mission's folder from the editor itself: go to the very top left, hit **Scenario** > **Open Scenario Folder**, and a windows file explorer will open outside Arma. If you don't see description.ext in your mission folder, just create it. Make sure the extension is really `.ext`, basic text editors will try to save it as `description.ext.txt`.
