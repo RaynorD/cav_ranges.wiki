@@ -12,16 +12,6 @@ There are essentially only four things you need to do:
 
 After that, the framework does the rest. 
 
-### Basic Mission Setup
-I'll quickly list the objects you need to have placed, but they'll be discussed in detail later.
-1. An object to act as the range's "brain", can be anything. Optionally it can have actions to control the range.
-2. A trigger surrounding where the players will be.
-3. An object directly at each lane's shooting position, like a hidden helper sphere.
-4. Your targets.
-5. Optionally some loudspeakers if you want some sounds.
-
-Just drop those in the vicinity for now, we'll come back to them later. 
-
 ### Description.ext
 We need to add a line to [description.ext](https://community.bistudio.com/wiki/Description.ext) to tell Arma where the framework's code is. Description.ext goes in the root mission folder. You can open that folder from the Eden editor itself. Go to File > Open Scenario Folder. If you don't see description.ext in your mission folder, just create it. Make sure the extension is really `.ext`, basic text editors will try to save it as `description.ext.txt`.
 
@@ -35,6 +25,14 @@ class cfgFunctions
 
 **NOTE:** You can only have one cfgFunctions in description.ext. If you already have one, just add `#include "cav_ranges\cfgFunctions.hpp"` within that block. Do NOT create a second cfgFunctions, as this will cause an error.  
 
-  
+### Basic Mission Setup
+I'll quickly list the objects you need to have placed, but they'll be discussed in detail later.
+1. An object to act as the range's "brain", can be anything. Optionally it can have actions to control the range.
+2. A trigger surrounding where the players will be.
+3. An object directly at each lane's shooting position, like a hidden helper sphere.
+4. Your targets.
+5. Optionally some loudspeakers if you want some sounds.
+
+Just drop those in the vicinity for now, we'll come back to them later. 
 
 Once this setup is done, you're ready for the [next section](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)).
