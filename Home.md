@@ -20,7 +20,7 @@ After some quick editor setup, all configuration is done via one function's argu
 ```
   "targets", //range type
   "Rifle Range", // title text
-  r2", // range tag
+  "r2", // range tag
   6, // lane count
   8, // targets per lane
   ...
