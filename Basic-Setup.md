@@ -10,8 +10,6 @@ There are essentially only four things you need to do:
 - Name the objects using the standard formats
 - Add the createRange function to init.sqf
 
-The order you follow doesn't matter, but this guide will follow that pattern.
-
 After that, the framework does the rest. 
 
 ### Basic Mission Setup
