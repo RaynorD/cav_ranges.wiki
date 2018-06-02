@@ -8,7 +8,7 @@ There are essentially only four things you need to do:
 - Add a line to description.ext
 - Place the targets and support objects in the editor to your liking
 - Name the objects using the standard formats
-- Add the createRange function to init.sqf
+- Add a createRange function call to init.sqf for each range
 
 After that, the framework does the rest. 
 
