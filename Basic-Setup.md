@@ -1,6 +1,6 @@
 This mission maker's guide will take you through the short process of setting up a range using cav_ranges. You may be creating the range itself right now, or have a range already in use by your group that you would like the framework to control.
 
-This guide will assume you know how to place and name objects in the [Eden Editor](https://community.bistudio.com/wiki/Eden_Editor).
+This guide will assume you know how to place and name objects in the [Eden Editor](https://community.bistudio.com/wiki/Eden_Editor) and know how to edit the init.sqf.
 
 ### The Core Steps
 There are essentially only four things you need to do:
