@@ -13,7 +13,7 @@ There are essentially only four things you need to do:
 After that, the framework does the rest. 
 
 ### Description.ext
-We need to add a line to [description.ext](https://community.bistudio.com/wiki/Description.ext) to tell Arma where the framework's code is. Description.ext goes in the root mission folder. You can open that folder from the Eden editor itself: go to the very top left, hit Scenario > Open Scenario Folder. If you don't see description.ext in your mission folder, just create it. Make sure the extension is really `.ext`, basic text editors will try to save it as `description.ext.txt`.
+We need to add a line to [description.ext](https://community.bistudio.com/wiki/Description.ext) to tell Arma where the framework's code is. Description.ext goes in the root mission folder. You can open that folder from the Eden editor itself: go to the very top left, hit Scenario > Open Scenario Folder, and a windows file explorer will open outside Arma. If you don't see description.ext in your mission folder, just create it. Make sure the extension is really `.ext`, basic text editors will try to save it as `description.ext.txt`.
 
 Next, copy and paste the following code into it: 
 ```c++
