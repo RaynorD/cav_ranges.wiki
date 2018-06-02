@@ -1,14 +1,23 @@
 ### Getting Started
 Whether you are creating a range from scratch or applying the framework to an existing range, the first step is to design or write down some key specifications for your range. These can of course be easily changed later, but we need to refer to some of these terms in the next article as you setup the mission objects.  
 
-I recommend opening a text file and placing each of these values into it as you go, because these are the arguments for the createRange function which you will call via init.sqf.  
+I recommend opening/creating init.sqf, copy and paste in the template below, and filling in each argument as you go.
 
-This article also serves as a reference for the createRange function.
+```sqf
+[
+    argument1,
+    argument2,
+    argument3,
+    argument4,
+    argument5,
+    argument6
+] call cav_ranges_fnc_createRange;
+```
 
 ### Rules
 As you move forward, there are some rules to keep in mind for everything to work right.
 * All lanes must have the same number of targets. I recommend they are the same distance from the shooter but that is not required. 
-* In the function call, if a value is optional and you don't want to use it, you must put **nil** in its place if there is a later argument that you do use.
+* In the function call, if a value is optional and you don't want to use it, you must put **nil** in its place if there is a later argument that you do use. Otherwise you can leave it off.
 
 ## Range Parameters
 ### 1 - Type
