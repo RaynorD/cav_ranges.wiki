@@ -82,7 +82,9 @@ This is a list of numbers representing the different levels of qualification, de
 Once you know your range sequence, figure out how many total targets the player should have hit to earn each award. Expert being the highest, down to no go meaning they didn't pass. 
 
 Example using US army qualifications for their max score of 40:  
-`sqf [38,30,23]`
+```sqf
+[38,30,23]
+```
 
 Any score 38 or above gets expert, 30 to 37 gets sharpshooter, 23 to 29 gets marksman, and below 23 gets no go.  
 
