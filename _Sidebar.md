@@ -2,7 +2,8 @@
 
 ### 1. [Basic Setup](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange))
 
-### 2. [Design Your Range (createRange)](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange))
+### 2. [Design Your Range](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange))
+- [fnc_createRange](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)#range-parameters)
 
 ### 3. [Setup Mission Objects](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects)  
 - [Control Object](https://github.com/RaynorD/cav_ranges/wiki/Setup-Mission-Objects#control-object)
