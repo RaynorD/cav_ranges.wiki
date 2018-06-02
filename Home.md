@@ -5,14 +5,14 @@ This modular framework allows rapid setup and configuration of multiple, fully f
 
 ## Features
 
-### Fully Modular Framework
-Modular design allows multiple types of ranges to be configured and operated with common functionality.  
+### Modular
+Modular design allows ranges with differing core behavior to function within a common framework.  
 
 Current modules:
-* **Popup Targets** - Animated targets are controlled via the scripts for traditional target ranges like rifle, pistol, and even grenade ranges.
-* **Spawned Targets** - Targets are destroyed by the shooter and respawn, for example in an anti-tank range.
+* **Popup Target Range** - Animated targets are controlled via the scripts for traditional target ranges like rifle, pistol, and even grenade ranges.
+* **Spawned Target Range** - Targets are destroyed by the shooter and respawn, for example in an anti-tank range.
 
-The common framework allows fast integration of new modules with completely different functionality, of which several are in development.
+The common framework allows fast integration of new modules with completely different functionality, several of which are in development.
 
 ### Easy configuration
 After some quick editor setup, all configuration is done via one function's arguments at mission init.
