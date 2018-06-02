@@ -45,8 +45,8 @@ A real time display shows information about the range, including range instructi
 
 ![range ui](https://i.imgur.com/R9RI2if.png)
 
-## Zero Dependencies
-Though it is crafted following CBA conventions, the framework is self contained and does not rely on CBA or any other mod, so it can be used on vanilla missions and servers, and without fear of a dependency update causing problems.
+## Vanilla Compatible
+Though it is crafted following CBA conventions, the framework is self-contained and does not rely on CBA or any other mod, so it can be used on vanilla missions and servers, and without fear of a dependency update causing problems.
 
 ## Setup Guide
 For detailed setup instructions, please see the [wiki](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)).
