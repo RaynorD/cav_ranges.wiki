@@ -42,7 +42,7 @@ Example: **gr_target_l3_t6**
 
 ## Loudspeakers
 ![speakers](https://i.imgur.com/8hMyaS8.png)  
-Speakers which will globally play via [say3d](https://community.bistudio.com/wiki/say3D) any sounds that you specify in the range sequence. They are optional. Per say3d description, you can use sounds in the main config or ones you define in cfgSounds in description.ext. You can have as many speakers as you like, but they must be named consecutively to be detected. The index here is not the lane index, just the index of speaker it is on that range. They can be any type of object, but I'd recommend one that makes sense to make very loud noises.
+Speakers which will play (via global [say3d](https://community.bistudio.com/wiki/say3D)) any sounds that you specify in the range sequence. They are optional. Per say3d description, you can use sounds in the main config or ones you define in cfgSounds in description.ext. You can have any number of speakers, but they must be named consecutively to be detected. The index here is not the lane index, just the index of speaker it is on that range. They can be any type of object, but I'd recommend one that makes sense to make very loud noises.
 
 Name format: **(range tag)** _ speaker _ **(index)**  
 Example: **gr_speaker_1**, **gr_speaker_2**, etc
