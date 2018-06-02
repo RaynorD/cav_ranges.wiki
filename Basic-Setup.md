@@ -30,7 +30,7 @@ class cfgFunctions
 ### Basic Mission Setup
 I'll quickly list the objects you need to have placed, but they'll be discussed in detail later.
 1. An object to act as the range's "brain", can be anything. Optionally it can have actions to control the range.
-2. A trigger surrounding where the players will be.
+2. A trigger encompassing all shooting and observing areas.
 3. An object directly at each lane's shooting position, like a hidden helper sphere.
 4. Your targets.
 5. Optionally some loudspeakers if you want some sounds.
