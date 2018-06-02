@@ -33,6 +33,6 @@ I'll quickly list the objects you need to have placed, but they'll be discussed 
 4. Your targets.
 5. Optionally some loudspeakers if you want some sounds.
 
-Just drop those in the vicinity for now, we'll come back to them later. 
+Just drop those anywhere in the mission for now and keep them in mind, we'll come back to them later. 
 
 Once this setup is done, you're ready for the [next section](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)).
