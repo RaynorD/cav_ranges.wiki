@@ -3,16 +3,16 @@ Whether you are creating a range from scratch or applying the framework to an ex
 
 To get started, open init.sqf in the root of your mission folder. If it doesn't exist, simply create it there. Again ensure the extension is really `.sqf`, basic text editors will try to save it as `init.sqf.txt`, which Arma will ignore.
 
-To save some time, here's a template for the function call:
+To give you a jumpstart, here's a template for the function call:
 
 ```sqf
 [
-    argument1,
-    argument2,
-    argument3,
-    argument4,
-    argument5,
-    argument6
+    "mode", // mode
+    "title", // title
+    "tag", // tag
+    [ // mode specific arguments
+        
+    ]  
 ] call cav_ranges_fnc_createRange;
 ```
 
