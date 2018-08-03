@@ -19,7 +19,7 @@ To give you a jumpstart, here's a template for the minimal function call:
 ### Rules
 As you move forward, there are some rules to keep in mind for everything to work right.
 * All lanes must have the same number of targets. I recommend they are the same distance from the shooter but that is not required. 
-* In the function call, if a value is optional and you don't want to use it, you must put **nil** in its place if there is a later argument that you do use. Otherwise you can leave it off.
+* In the function call, if a value is optional and you don't need it, you must put **nil** in its place. The exception to this is if there are no later arguments you want to define. In that case you can simply leave it/them off.
 
 ## Range Parameters
 ### 1 - Type
