@@ -37,4 +37,4 @@ I'll quickly list the objects you need to have placed, but they'll be discussed 
 
 Just drop those anywhere in the mission for now and keep them in mind, we'll come back to them later. 
 
-Once this setup is done, you're ready for the [next section](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range-(createRange)).
+Once this setup is done, you're ready for the [next section](https://github.com/RaynorD/cav_ranges/wiki/Design-Your-Range).
