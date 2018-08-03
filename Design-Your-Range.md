@@ -1,7 +1,9 @@
 ### Getting Started
-Whether you are creating a range from scratch or applying the framework to an existing range, the first step is to design or write down some key specifications for your range. These can of course be easily changed later, but we need to refer to some of these terms in the next article as you setup the mission objects.  
+Whether you are creating a range from scratch or applying the framework to an existing range, the first step is to design or write down some key specifications for your range. These can of course be easily changed later, but we need to refer to some of these terms in the next article as you setup the mission objects. 
 
-I recommend opening/creating init.sqf, copy and paste in the template below, and filling in each argument as you go.
+To get started, open init.sqf in the root of your mission folder. If it doesn't exist, simply create it there.  
+
+To save some time, here's a template for the function call:
 
 ```sqf
 [
