@@ -7,12 +7,12 @@ To give you a jumpstart, here's a template for the minimal function call:
 
 ```sqf
 [
-    "mode", // mode
-    "title", // title
-    "tag", // tag
-    [ // mode specific arguments
-        
-    ]  
+    argument1,
+    argument2,
+    argument3,
+    argument4,
+    argument5,
+    argument6
 ] call cav_ranges_fnc_createRange;
 ```
 
