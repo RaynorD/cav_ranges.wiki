@@ -7,12 +7,12 @@ To give you a jumpstart, here's a template for the minimal function call:
 
 ```sqf
 [
-    argument1,
-    argument2,
-    argument3,
-    argument4,
-    argument5,
-    argument6
+    argument1, //Type
+    argument2, //Title
+    argument3, //Tag
+    argument4, //Lane Count
+    argument5, //Targets per Lane
+    argument6  //Sequence
 ] call cav_ranges_fnc_createRange;
 ```
 
