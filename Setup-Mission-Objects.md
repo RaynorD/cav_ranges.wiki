@@ -47,15 +47,6 @@ Speakers which will play (via global [say3d](https://community.bistudio.com/wiki
 Name format: **(range tag)** _ speaker _ **(index)**  
 Example: **gr_speaker_1**, **gr_speaker_2**, etc
 
-## Instructors
-![instructors](https://i.imgur.com/gHRhETL.jpg)  
-The ability to control the ranges is limited to certain players designated as "instructors". By default, instructors will receive a player action to control the ranges.  
-
-Place the following code in the init field of a playable unit to make that player an instructor:  
-`this setVariable ["cav_ranges_instructor", true];`
-
-
-
 ***
 
 ### Example Range
