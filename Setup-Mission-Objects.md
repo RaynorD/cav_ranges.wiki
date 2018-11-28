@@ -51,7 +51,7 @@ Example: **gr_speaker_1**, **gr_speaker_2**, etc
 ![instructors](https://i.imgur.com/gHRhETL.jpg)  
 ![instructors](https://i.imgur.com/MmKqHuM.png)  
 
-The ability to control the ranges is limited to certain players designated as "instructors". By default, the actions are only added to the control object, but there is a range option to also add an collapsing player action menu as displayed in the second image above.  
+The ability to control the ranges is limited to certain players designated as "instructors". By default, the actions are only added to the control object, but there is a range option to also add a collapsing player action menu as displayed in the second image above.  
 
 Place the following code in the init field of a playable unit to make that player an instructor:  
 `this setVariable ["cav_ranges_instructor", true];`
