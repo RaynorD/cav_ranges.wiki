@@ -48,9 +48,13 @@ Name format: **(range tag)** _ speaker _ **(index)**
 Example: **gr_speaker_1**, **gr_speaker_2**, etc
 
 ## Instructors
-![targets](https://i.imgur.com/EeulPNU.png)  
+![instructors](https://i.imgur.com/gHRhETL.jpg)  
+![instructors](https://i.imgur.com/MmKqHuM.png)  
 
-A target, gets shot at. If using the "targets" range mode, a popup target (that uses the "terc" animation to popup) must be used. If using the "spawn" mode, anything that can die can be used.
+The ability to control the ranges is limited to certain players designated as "instructors". By default, the actions are only added to the control object, but there is a range option to also add an collapsing player action menu as displayed in the second image above.
+
+Place the following code in the init field of a playable unit to make that player an instructor:
+`this setVariable ["cav_ranges_instructor", true];`
 
 ***
 
