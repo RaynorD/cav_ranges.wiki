@@ -47,6 +47,11 @@ Speakers which will play (via global [say3d](https://community.bistudio.com/wiki
 Name format: **(range tag)** _ speaker _ **(index)**  
 Example: **gr_speaker_1**, **gr_speaker_2**, etc
 
+## Instructors
+![targets](https://i.imgur.com/EeulPNU.png)  
+
+A target, gets shot at. If using the "targets" range mode, a popup target (that uses the "terc" animation to popup) must be used. If using the "spawn" mode, anything that can die can be used.
+
 ***
 
 ### Example Range
