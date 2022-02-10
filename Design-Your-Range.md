@@ -62,7 +62,7 @@ This value will be an array. You would create the two events above like this, as
 ```sqf
 [
   [[4,6], 5],  
-  ["Reload your weapon, 10]  
+  ["Reload your weapon", 10]  
 ]  
 ```
 A short grenade range example:
