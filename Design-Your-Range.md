@@ -106,7 +106,7 @@ When set to true, start and stop actions for this range will be added to instruc
 
 ## 10 - Custom Texture
 _Boolean, optional_  
-If true, popup targets on this range will be set to a custom black texture for better visibility against light terrain. The default texture is low resolution for distant targets. A larger high resolution texture is available in the [optional](https://github.com/RaynorD/cav_ranges/tree/master/optional)folder.
+If true, popup targets on this range will be set to a custom black texture for better visibility against light terrain. The default texture is low resolution to avoid bloating the mission folder, but should look fine for distant targets. If your targets are very close, a larger high resolution texture is available in the [optional](https://github.com/RaynorD/cav_ranges/tree/master/optional)folder.
 ![targets](https://i.imgur.com/Rao9nn1.png)
  
 
